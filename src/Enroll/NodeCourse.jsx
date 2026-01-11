@@ -1,6 +1,6 @@
 import React from "react";
 import Navbar from "../Courses/Navbar";
-import { useNavigate } from "react-router-dom";   // ⭐ IMPORTANT
+import { useNavigate } from "react-router-dom";   
 
 const NodeCourse = () => {
   const navigate = useNavigate();

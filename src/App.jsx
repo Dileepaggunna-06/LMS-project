@@ -28,13 +28,9 @@ function App() {
         <Route path="/courses" element={<CoursesPage />} />
         <Route path="/home" element={<Home />} />
         <Route path="/add-course" element={<AddCourse />} />
-        
-        {/* Profile Dropdown Navigation Routes */}
         <Route path="/enrolments" element={<Enrolments />} />
         <Route path="/learn/:courseId" element={<CourseLearning />} />
         <Route path="/educator-dashboard" element={<AddCourse />} />
-
-        {/* ENROLL COURSE PAGES */}
         <Route path="/texttoimage" element={<TextToImage />} />
         <Route path="/webdevelopment" element={<WebDevelopment />} />
         <Route path="/python" element={<Python />} />
